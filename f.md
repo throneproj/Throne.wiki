@@ -1,1 +1,0 @@
-osascript -e  ‘do shell script “chown root:wheel /Users/mahdi/Desktop/deployment/macos-amd64/nekoray.app/Contents/MacOS/nekobox_core” with administrator priviliges’0:1: syntax error: A unknown token can’t go here. (-2740)
